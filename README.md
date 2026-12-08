@@ -86,3 +86,7 @@ npm run check:web
 ## 许可
 
 许可条款与相关声明见 [LICENSE](LICENSE) 和 [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt)。
+
+## Cloudflare Pages
+
+This repository is configured for automatic deployment on Cloudflare Pages. Production site: https://dear-you-c5v.pages.dev
