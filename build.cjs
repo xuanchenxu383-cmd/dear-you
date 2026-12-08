@@ -1,3 +1,4 @@
+/* Cloudflare Pages production build: npm run build -> dist/ */
 const fs = require('node:fs');
 const path = require('node:path');
 const here = __dirname;
